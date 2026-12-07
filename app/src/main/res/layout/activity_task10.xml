@@ -1,0 +1,20 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <EditText android:id="@+id/etId" style="@style/Field" android:hint="Id" android:inputType="number" />
+        <EditText android:id="@+id/etName" style="@style/Field" android:hint="Name" />
+        <EditText android:id="@+id/etEmail" style="@style/Field" android:hint="Email" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnInsert" style="@style/Btn" android:text="Insert" />
+            <Button android:id="@+id/btnUpdate" style="@style/Btn" android:text="Update" />
+            <Button android:id="@+id/btnDelete" style="@style/Btn" android:text="Delete" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnCountMain" style="@style/Btn" android:text="Count (main)" />
+            <Button android:id="@+id/btnCountSafe" style="@style/Btn" android:text="Count (suspend)" />
+        </LinearLayout>
+        <EditText android:id="@+id/etSearch" style="@style/Field" android:hint="Search (Modify C)" />
+        <TextView android:id="@+id/tvStatus" style="@style/Field" />
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

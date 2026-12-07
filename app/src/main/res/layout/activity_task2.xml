@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <EditText android:id="@+id/etInput" style="@style/Field" android:hint="Enter text" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnWrite" style="@style/Btn" android:text="Write" />
+            <Button android:id="@+id/btnRead" style="@style/Btn" android:text="Read" />
+            <Button android:id="@+id/btnInfo" style="@style/Btn" android:text="Info" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnCache" style="@style/Btn" android:text="Cache" />
+            <Button android:id="@+id/btnExternal" style="@style/Btn" android:text="External" />
+            <Button android:id="@+id/btnRaw" style="@style/Btn" android:text="Raw" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnAppend" style="@style/Btn" android:text="Append (A)" />
+            <Button android:id="@+id/btnReadLines" style="@style/Btn" android:text="Read lines (B)" />
+        </LinearLayout>
+        <EditText android:id="@+id/etFileName" style="@style/Field" android:hint="File name (Make)" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSaveNamed" style="@style/Btn" android:text="Save file" />
+            <Button android:id="@+id/btnListFiles" style="@style/Btn" android:text="List" />
+            <Button android:id="@+id/btnDeleteFile" style="@style/Btn" android:text="Delete" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

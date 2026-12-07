@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <EditText android:id="@+id/etId" style="@style/Field" android:hint="Id" android:inputType="number" />
+        <EditText android:id="@+id/etName" style="@style/Field" android:hint="Name" />
+        <EditText android:id="@+id/etEmail" style="@style/Field" android:hint="Email" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnInsert" style="@style/Btn" android:text="Insert" />
+            <Button android:id="@+id/btnList" style="@style/Btn" android:text="List" />
+            <Button android:id="@+id/btnUpdate" style="@style/Btn" android:text="Update" />
+            <Button android:id="@+id/btnDelete" style="@style/Btn" android:text="Delete" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSearchUnsafe" style="@style/Btn" android:text="Search UNSAFE" />
+            <Button android:id="@+id/btnSearchSafe" style="@style/Btn" android:text="Search safe" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnReplace" style="@style/Btn" android:text="replace (B)" />
+            <Button android:id="@+id/btnUpdateExec" style="@style/Btn" android:text="execSQL (C)" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

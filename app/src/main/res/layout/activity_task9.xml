@@ -1,0 +1,19 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnImport" style="@style/Btn" android:text="Import" />
+            <Button android:id="@+id/btnImportTx" style="@style/Btn" android:text="Import tx (A)" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnList" style="@style/Btn" android:text="List" />
+            <Button android:id="@+id/btnReset" style="@style/Btn" android:text="Reset" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnImportMake" style="@style/Btn" android:text="Import campus" />
+            <Button android:id="@+id/btnResetMake" style="@style/Btn" android:text="Reset + import" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

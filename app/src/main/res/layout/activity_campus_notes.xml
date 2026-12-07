@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <TextView android:id="@+id/tvGreeting" style="@style/Field" android:textSize="20sp" />
+        <Button android:id="@+id/btnSettings" style="@style/Field" android:text="Settings" />
+        <EditText android:id="@+id/etTitle" style="@style/Field" android:hint="Title" />
+        <EditText android:id="@+id/etBody" style="@style/Field" android:hint="Body" android:minLines="3" />
+        <ImageView android:id="@+id/ivAttachment" android:layout_width="match_parent"
+            android:layout_height="160dp" android:scaleType="fitCenter" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnPickImage" style="@style/Btn" android:text="Attach" />
+            <Button android:id="@+id/btnSave" style="@style/Btn" android:text="Save" />
+            <Button android:id="@+id/btnNew" style="@style/Btn" android:text="New" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnDelete" style="@style/Btn" android:text="Delete" />
+            <Button android:id="@+id/btnExport" style="@style/Btn" android:text="Export" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvStatus" style="@style/Field" />
+        <EditText android:id="@+id/etSearch" style="@style/Field" android:hint="Search by title" />
+        <ListView android:id="@+id/lvNotes" android:layout_width="match_parent"
+            android:layout_height="300dp" android:nestedScrollingEnabled="true" />
+    </LinearLayout>
+</ScrollView>

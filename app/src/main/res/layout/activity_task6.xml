@@ -1,0 +1,23 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnCreate" style="@style/Btn" android:text="Create" />
+            <Button android:id="@+id/btnInsert" style="@style/Btn" android:text="Insert" />
+            <Button android:id="@+id/btnCount" style="@style/Btn" android:text="Count" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnBad" style="@style/Btn" android:text="Bad SQL (A)" />
+            <Button android:id="@+id/btnDrop" style="@style/Btn" android:text="Delete DB (C)" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnBrokenNoTx" style="@style/Btn" android:text="No tx (B)" />
+            <Button android:id="@+id/btnBrokenTx" style="@style/Btn" android:text="With tx (B)" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnCourses" style="@style/Btn" android:text="Courses (Make)" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

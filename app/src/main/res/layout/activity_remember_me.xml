@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Page" android:layout_height="match_parent">
+    <TextView android:id="@+id/tvCount" style="@style/Field" android:textSize="16sp" />
+    <EditText android:id="@+id/etUsername" style="@style/Field" android:hint="Username" />
+    <CheckBox android:id="@+id/cbRemember" style="@style/Field" android:text="Remember me" />
+    <Button android:id="@+id/btnSave" style="@style/Field" android:text="Save" />
+    <TextView android:id="@+id/tvOutput" style="@style/Out" />
+</LinearLayout>

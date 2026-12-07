@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <EditText android:id="@+id/etName" style="@style/Field" android:hint="Name" />
+        <EditText android:id="@+id/etAge" style="@style/Field" android:hint="Age" android:inputType="number" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSave" style="@style/Btn" android:text="Save (apply)" />
+            <Button android:id="@+id/btnCommit" style="@style/Btn" android:text="Commit" />
+            <Button android:id="@+id/btnLoad" style="@style/Btn" android:text="Load" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSaveDark" style="@style/Btn" android:text="Dark=true" />
+            <Button android:id="@+id/btnRemoveAge" style="@style/Btn" android:text="Remove age" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear all" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnActivityPrefs" style="@style/Btn" android:text="getPrefs (B)" />
+            <Button android:id="@+id/btnWrongType" style="@style/Btn" android:text="Wrong type (C)" />
+            <Button android:id="@+id/btnSaveKtx" style="@style/Btn" android:text="KTX (D)" />
+        </LinearLayout>
+        <Button android:id="@+id/btnClearOutput" style="@style/Field" android:text="Clear output" />
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

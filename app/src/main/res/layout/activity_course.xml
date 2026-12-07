@@ -1,0 +1,15 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <EditText android:id="@+id/etCode" style="@style/Field" android:hint="Code" />
+        <EditText android:id="@+id/etTitle" style="@style/Field" android:hint="Title" />
+        <EditText android:id="@+id/etCredit" style="@style/Field" android:hint="Credit" android:inputType="number" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnAdd" style="@style/Btn" android:text="Add / replace" />
+            <Button android:id="@+id/btnDelete" style="@style/Btn" android:text="Delete" />
+        </LinearLayout>
+        <EditText android:id="@+id/etFilterCredit" style="@style/Field"
+            android:hint="Filter by credit (empty = all)" android:inputType="number" />
+        <TextView android:id="@+id/tvList" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

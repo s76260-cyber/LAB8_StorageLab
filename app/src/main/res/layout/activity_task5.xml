@@ -1,0 +1,15 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <TextView android:id="@+id/tvLive" style="@style/Field" android:textSize="18sp" />
+        <EditText android:id="@+id/etName" style="@style/Field" android:hint="Name" />
+        <EditText android:id="@+id/etAge" style="@style/Field" android:hint="Age" android:inputType="number" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSave" style="@style/Btn" android:text="Save" />
+            <Button android:id="@+id/btnRead" style="@style/Btn" android:text="Read once" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <Switch android:id="@+id/swDark" style="@style/Field" android:text="Dark mode" />
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,23 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnLoop" style="@style/Btn" android:text="Loop" />
+            <Button android:id="@+id/btnTrace" style="@style/Btn" android:text="Trace" />
+            <Button android:id="@+id/btnCrash" style="@style/Btn" android:text="Errors" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnQuery" style="@style/Btn" android:text="query (A)" />
+            <Button android:id="@+id/btnReverse" style="@style/Btn" android:text="Reverse (B)" />
+            <Button android:id="@+id/btnEmpty" style="@style/Btn" android:text="Empty (C)" />
+        </LinearLayout>
+        <EditText android:id="@+id/etSearch" style="@style/Field" android:hint="Search name" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSearch" style="@style/Btn" android:text="Search" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <ListView android:id="@+id/lvStudents" android:layout_width="match_parent"
+            android:layout_height="220dp" android:nestedScrollingEnabled="true" />
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>

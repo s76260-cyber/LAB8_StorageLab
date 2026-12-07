@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Page" android:layout_height="match_parent">
+    <TextView android:id="@+id/tvPreview" style="@style/Field" android:text="Hello" />
+    <EditText android:id="@+id/etDisplayName" style="@style/Field" android:hint="Display name" />
+    <Button android:id="@+id/btnSaveName" style="@style/Field" android:text="Save name" />
+    <Switch android:id="@+id/swDark" style="@style/Field" android:text="Dark mode" />
+    <RadioGroup android:id="@+id/rgFont" style="@style/Row">
+        <RadioButton android:id="@+id/rbSmall" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Small" />
+        <RadioButton android:id="@+id/rbMedium" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Medium" />
+        <RadioButton android:id="@+id/rbLarge" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Large" />
+    </RadioGroup>
+    <TextView android:id="@+id/tvOutput" style="@style/Out" />
+</LinearLayout>

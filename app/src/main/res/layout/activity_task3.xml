@@ -1,0 +1,24 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout style="@style/Page">
+        <ImageView android:id="@+id/ivPreview" android:layout_width="match_parent"
+            android:layout_height="160dp" android:scaleType="fitCenter" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnPick" style="@style/Btn" android:text="Pick photo" />
+            <Button android:id="@+id/btnSaveDoc" style="@style/Btn" android:text="Save doc" />
+            <Button android:id="@+id/btnOpenDoc" style="@style/Btn" android:text="Open doc" />
+        </LinearLayout>
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnSaveMedia" style="@style/Btn" android:text="Save to gallery" />
+            <Button android:id="@+id/btnQueryMedia" style="@style/Btn" android:text="List images" />
+            <Button android:id="@+id/btnPermission" style="@style/Btn" android:text="Permission" />
+        </LinearLayout>
+        <EditText android:id="@+id/etCopyName" style="@style/Field" android:hint="Name for the copy (Make)" />
+        <LinearLayout style="@style/Row">
+            <Button android:id="@+id/btnCopyToGallery" style="@style/Btn" android:text="Pick and copy" />
+            <Button android:id="@+id/btnExportSummary" style="@style/Btn" android:text="Export summary" />
+            <Button android:id="@+id/btnClear" style="@style/Btn" android:text="Clear" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvOutput" style="@style/Out" />
+    </LinearLayout>
+</ScrollView>
